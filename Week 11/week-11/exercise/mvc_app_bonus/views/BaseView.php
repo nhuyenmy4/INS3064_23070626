@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-16
  * Task:       Week 11 - Exercise C - BaseView abstract class
  *             Shared escape() and page layout. It cannot be created with "new"
@@ -54,7 +54,7 @@ abstract class BaseView implements Renderable
     <main>
 {$content}
     </main>
-    <footer>&copy; {$year} MVC Store · Pham Hoang Long (23070638)</footer>
+    <footer>&copy; {$year} MVC Store</footer>
 </body>
 </html>
 HTML;

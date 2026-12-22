@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-16
  * Task:       Week 11 - Exercise B - database connection
  *             Creates the products table and sample rows if they are missing.

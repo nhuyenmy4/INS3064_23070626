@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-16
  * Task:       Week 11 - Exercise C - front controller and router
  *             Same routes as Exercise B; the views are now classes.

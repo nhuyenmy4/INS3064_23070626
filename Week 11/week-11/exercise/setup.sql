@@ -1,5 +1,5 @@
--- Name:       Pham Hoang Long
--- Student ID: 23070638
+-- Name:
+-- Student ID:
 -- Date:       2026-12-16
 -- Task:       Week 11 - Exercise 11 - database used by Exercises A, B and C
 --             Run this file once in phpMyAdmin before opening the PHP pages.

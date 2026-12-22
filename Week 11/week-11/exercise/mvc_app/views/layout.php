@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-16
  * Task:       Week 11 - Exercise B - shared layout
  *             Needs $pageTitle and $view (path of the page view, or null for 404).
@@ -43,6 +43,6 @@
             </div>
         <?php endif; ?>
     </main>
-    <footer>&copy; <?= date('Y') ?> MVC Store · Pham Hoang Long (23070638)</footer>
+    <footer>&copy; <?= date('Y') ?> MVC Store</footer>
 </body>
 </html>
