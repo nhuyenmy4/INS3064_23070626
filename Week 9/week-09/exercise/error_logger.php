@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-03
  * Task:       Week 09 - Exercise C (bonus): Error Logger
  *             A reusable ErrorLogger class (INFO / WARNING / ERROR) used by the
