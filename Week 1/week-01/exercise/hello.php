@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-03
  * Task:       Week 01 - Exercise A: "Hello, PHP!"
  *             Practise echo, print and both kinds of comments.

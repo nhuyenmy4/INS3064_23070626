@@ -1,14 +1,14 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-03
  * Task:       Week 01 - Exercise B: "Personal Info Page"
  *             Embed PHP variables, an array and date() inside an HTML5 page.
  */
 
 // Personal data kept in PHP variables
-$name    = "Pham Hoang Long";
+$name    = "";
 $age     = 21;
 $major   = "Multimedia Design and Web Development (INS3064)";
 $hobbies = ["Listening to music", "Playing football", "Running"];
