@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-20
  * Task:       Week 15 - Exercise 15 (B) - database connection, products table, 4 samples
  */
