@@ -1,5 +1,5 @@
--- Name:       Pham Hoang Long
--- Student ID: 23070638
+-- Name:
+-- Student ID:
 -- Date:       2026-12-20
 -- Task:       Week 12 - Exercise 12 - database for product_manager
 --             Run once in phpMyAdmin; config.php then creates/seeds the tables if missing.

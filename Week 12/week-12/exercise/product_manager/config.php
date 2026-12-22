@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-20
  * Task:       Week 12 - Exercise 12 - config: PDO connection, tables, seed data,
  *             flash helpers and the shared image upload function (Exercise B).
