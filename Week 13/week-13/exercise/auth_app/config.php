@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-20
  * Task:       Week 13 - Exercise 13 - config: session, PDO, tables, seed users,
  *             helpers (login check, roles, remember-me tokens, auto-login).
