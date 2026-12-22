@@ -1,6 +1,6 @@
 -- =============================================================
--- Name:       Pham Hoang Long
--- Student ID: 23070638
+-- Name:
+-- Student ID:
 -- Date:       2026-12-03
 -- Task:       Week 04 - In-class exercise: Introduction to MySQL
 --             Exercise A: student_management (required)
