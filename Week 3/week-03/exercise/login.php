@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-03
  * Task:       Week 03 - Exercise C (bonus): "Login Form"
  *             Hard-coded login with a session counter that locks after 3 failures.

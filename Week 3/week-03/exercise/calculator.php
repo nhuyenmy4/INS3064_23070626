@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-03
  * Task:       Week 03 - Exercise B: "Calculator Form"
  *             Two numbers + an operation from a dropdown, result shown as an equation.
