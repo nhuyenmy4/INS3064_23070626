@@ -1,6 +1,6 @@
 -- =============================================================
--- Name:       Pham Hoang Long
--- Student ID: 23070638
+-- Name:
+-- Student ID:
 -- Date:       2026-12-03
 -- Task:       Week 10 - In-class exercise setup: store_db with 15 products
 --             (script from the exercise sheet). Run it once before opening the PHP pages.

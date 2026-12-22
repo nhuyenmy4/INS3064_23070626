@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-03
  * Task:       Week 10 - Exercise B: Full CRUD (single file, routed by ?action=)
  *             + Exercise C (bonus): pagination (10 per page) and search by name.
