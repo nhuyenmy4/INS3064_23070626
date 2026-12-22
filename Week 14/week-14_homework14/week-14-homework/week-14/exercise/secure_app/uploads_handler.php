@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-20
  * Task:       Week 14 - Exercise 14 (B) - upload handler
  *             CSRF -> upload error -> size <= 2 MB -> real MIME with finfo ->

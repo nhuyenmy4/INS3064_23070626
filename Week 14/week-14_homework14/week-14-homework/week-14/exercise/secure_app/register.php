@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-20
  * Task:       Week 14 - Exercise 14 (A) - secure registration
  *             CSRF first, validation, uniqueness with prepared statements,

@@ -1,7 +1,7 @@
 <?php
 /*
- * Name:       Pham Hoang Long
- * Student ID: 23070638
+ * Name:
+ * Student ID:
  * Date:       2026-12-20
  * Task:       Week 14 - Exercise 14 (A) - secure login
  *             1. CSRF token checked FIRST  2. prepared statement  3. password_verify

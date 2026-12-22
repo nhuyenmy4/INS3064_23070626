@@ -1,6 +1,6 @@
 # Security Audit Report — vulnerable.php
 
-Exercise 14 (C) · Pham Hoang Long · 23070638
+Exercise 14 (C)
 Original file: [vulnerable.php.txt](vulnerable.php.txt) (saved as `.txt` so it can never run). Fixed file: [secure_version.php](secure_version.php).
 Line numbers refer to `vulnerable.php.txt`.
 
