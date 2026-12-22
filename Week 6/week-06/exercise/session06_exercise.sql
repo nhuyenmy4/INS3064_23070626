@@ -1,6 +1,6 @@
 -- =============================================================
--- Name:       Pham Hoang Long
--- Student ID: 23070638
+-- Name:
+-- Student ID:
 -- Date:       2026-12-03
 -- Task:       Week 06 - In-class exercise: Database Design
 --             File: session06_exercise.sql
